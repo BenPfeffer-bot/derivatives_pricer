@@ -25,10 +25,10 @@ st.set_page_config(
 # Custom CSS for styling
 st.markdown("""
 <style>
-    /* Main background and text */
-    .stApp {
-        background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
-    }
+    # /* Main background and text */
+    # # .stApp {
+    # #     background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    # # }
     
     /* Sidebar styling */
     [data-testid="stSidebar"] {
